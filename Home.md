@@ -25,8 +25,6 @@ First pioneered by Fore through FNIS for Skyrim, then further developed through 
 
 ### Engine Comparison
 
-# Comparison Table
-
 
 |                         | **Pandora**                             | **Nemesis**                            | **FNIS**                 |
 | -------------           | ------------                            | -------------                          | ------------             |
