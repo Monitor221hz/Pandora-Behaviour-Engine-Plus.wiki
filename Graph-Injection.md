@@ -141,19 +141,19 @@ Here are the behavior, character, and root state machine info for all the vanill
 | Goat              | goatproject                   | goatbehavior            |   goatcharater             |                         | 
 | Hagraven          | hagravenproject               | hagravenbehavior        |   hagravencharacter        |                         | 
 | Horker            | horkerproject                 | horkerbehavior          |   horker                   |                         | 
-| Horse             | horseproject                  |                         |                            |                         | 
-| Ice Wraith        | icewraithproject              |                         |                            |                         | 
-| Mammoth           | mammothproject                |                         |                            |                         | 
-| Mudcrab           | mudcrabproject                |                         |                            |                         | 
-| Sabre Cat         | sabrecatproject               |                         |                            |                         | 
-| Skeever           | skeeverproject                |                         |                            |                         | 
-| Slaughterfish     | slaughterfishproject          |                         |                            |                         | 
-| Spriggan          | spriggan                      |                         |                            |                         | 
-| Troll             | trollproject                  |                         |                            |                         | 
-| Vampire Lord      | vampirelord                   |                         |                            |                         | 
-| Werewolf Beast    | werewolfbeastproject          |                         |                            |                         | 
-| Wisp              | wispproject                   |                         |                            |                         | 
-| Witchlight        | witchlightproject             |                         |                            |                         | 
-| Chicken           | chickenproject                |                         |                            |                         | 
-| Hare              | hareproject                   |                         |                            |                         | 
+| Horse             | horseproject                  | horsebehavior           |   horse                    |                         | 
+| Ice Wraith        | icewraithproject              | icewraithbehavior       |   icewraithcharacter       |                         | 
+| Mammoth           | mammothproject                | mammothbehavior         |   mammothcharacter         |                         | 
+| Mudcrab           | mudcrabproject                | mudcrabbehavior         |   mudcrabcharacter         |                         | 
+| Sabre Cat         | sabrecatproject               | sabrecatbehavior        |   sabrecat                 |                         | 
+| Skeever           | skeeverproject                | skeeverbehavior         |   skeevercharacter         |                         | 
+| Slaughterfish     | slaughterfishproject          | slaughterfishbehavior   |   slaughterfish            |                         | 
+| Spriggan          | spriggan                      | sprigganbehavior        |   spriggan                 |                         | 
+| Troll             | trollproject                  | trollbehavior           |   troll                    |                         | 
+| Vampire Lord      | vampirelord                   | vampirelord             |   vampirelord              |                         | 
+| Werewolf Beast    | werewolfbeastproject          | werewolfbehavior        |   werewolf                 |                         | 
+| Wisp              | wispproject                   | wispbehavior            |   wispcharacter            |                         | 
+| Witchlight        | witchlightproject             | witchlightcharacter     |   witchlightbehavior       |                         | 
+| Chicken           | chickenproject                | chickenbehavior         |   chickencharater          |                         | 
+| Hare              | hareproject                   | harebehavior            |   harecharater             |                         | 
 
