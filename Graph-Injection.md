@@ -129,31 +129,31 @@ Here are the behavior, character, and root state machine info for all the vanill
 | Cow               | highlandcowproject            | h-cowbehavior           |   h_cowcharater            |         #0152           | 
 | Deer              | deerproject                   | deerbehavior            |   deercharater             |         #0145           | 
 | Dragon            | dragonproject                 | dragonbehavior          |   dragontest               |         #1588           | 
-| Dragon Priest     | dragon_priest                 | dragon_priest           |   dragon_priest            |                         | 
+| Dragon Priest     | dragon_priest                 | dragon_priest           |   dragon_priest            |         #0758           | 
 | Draugr            | draugrproject                 | draugrbehavior          |   draugr                   |         #1998           | 
 | Skeleton          | draugrskeletonproject         | draugrbehavior          |   draugr_skeleton          |         #1998           | 
-| Dwarven Sphere    | spherecenturion               | scbehavior              |   spherecenturion          |                         | 
-| Dwarven Spider    | dwarvenspidercenturionproject | dwarvenspiderbehavior   |   dwarvenspidercenturion   |                         | 
-| Dwarven Centurion | steamproject                  | steambehavior           |   dwarvensteam             |                         | 
-| Falmer            | falmerproject                 | falmerbehavior          |   falmer                   |                         | 
-| Frostbite Spider  | frostbitespiderproject        | frostbitespiderbehavior |   frostbitespidercharacter |                         | 
-| Giant             | giantproject                  | giantbehavior           |   giantcharacter           |                         | 
-| Goat              | goatproject                   | goatbehavior            |   goatcharater             |                         | 
-| Hagraven          | hagravenproject               | hagravenbehavior        |   hagravencharacter        |                         | 
-| Horker            | horkerproject                 | horkerbehavior          |   horker                   |                         | 
-| Horse             | horseproject                  | horsebehavior           |   horse                    |                         | 
-| Ice Wraith        | icewraithproject              | icewraithbehavior       |   icewraithcharacter       |                         | 
-| Mammoth           | mammothproject                | mammothbehavior         |   mammothcharacter         |                         | 
-| Mudcrab           | mudcrabproject                | mudcrabbehavior         |   mudcrabcharacter         |                         | 
-| Sabre Cat         | sabrecatproject               | sabrecatbehavior        |   sabrecat                 |                         | 
-| Skeever           | skeeverproject                | skeeverbehavior         |   skeevercharacter         |                         | 
-| Slaughterfish     | slaughterfishproject          | slaughterfishbehavior   |   slaughterfish            |                         | 
-| Spriggan          | spriggan                      | sprigganbehavior        |   spriggan                 |                         | 
-| Troll             | trollproject                  | trollbehavior           |   troll                    |                         | 
-| Vampire Lord      | vampirelord                   | vampirelord             |   vampirelord              |                         | 
-| Werewolf Beast    | werewolfbeastproject          | werewolfbehavior        |   werewolf                 |                         | 
-| Wisp              | wispproject                   | wispbehavior            |   wispcharacter            |                         | 
-| Witchlight        | witchlightproject             | witchlightcharacter     |   witchlightbehavior       |                         | 
-| Chicken           | chickenproject                | chickenbehavior         |   chickencharater          |                         | 
-| Hare              | hareproject                   | harebehavior            |   harecharater             |                         | 
+| Dwarven Sphere    | spherecenturion               | scbehavior              |   spherecenturion          |         #0780           | 
+| Dwarven Spider    | dwarvenspidercenturionproject | dwarvenspiderbehavior   |   dwarvenspidercenturion   |         #0394           | 
+| Dwarven Centurion | steamproject                  | steambehavior           |   dwarvensteam             |         #0538           | 
+| Falmer            | falmerproject                 | falmerbehavior          |   falmer                   |         #1294           | 
+| Frostbite Spider  | frostbitespiderproject        | frostbitespiderbehavior |   frostbitespidercharacter |         #0402           | 
+| Giant             | giantproject                  | giantbehavior           |   giantcharacter           |         #0795           | 
+| Goat              | goatproject                   | goatbehavior            |   goatcharater             |         #0140           | 
+| Hagraven          | hagravenproject               | hagravenbehavior        |   hagravencharacter        |         #0634           | 
+| Horker            | horkerproject                 | horkerbehavior          |   horker                   |         #0161           | 
+| Horse             | horseproject                  | horsebehavior           |   horse                    |         #0493           | 
+| Ice Wraith        | icewraithproject              | icewraithbehavior       |   icewraithcharacter       |         #0262           | 
+| Mammoth           | mammothproject                | mammothbehavior         |   mammothcharacter         |         #0155           | 
+| Mudcrab           | mudcrabproject                | mudcrabbehavior         |   mudcrabcharacter         |         #0481           | 
+| Sabre Cat         | sabrecatproject               | sabrecatbehavior        |   sabrecat                 |         #0140           | 
+| Skeever           | skeeverproject                | skeeverbehavior         |   skeevercharacter         |         #0132           | 
+| Slaughterfish     | slaughterfishproject          | slaughterfishbehavior   |   slaughterfish            |         #0128           | 
+| Spriggan          | spriggan                      | sprigganbehavior        |   spriggan                 |         #0610           | 
+| Troll             | trollproject                  | trollbehavior           |   troll                    |         #0708           | 
+| Vampire Lord      | vampirelord                   | vampirelord             |   vampirelord              |         #1114           | 
+| Werewolf Beast    | werewolfbeastproject          | werewolfbehavior        |   werewolf                 |         #1207           | 
+| Wisp              | wispproject                   | wispbehavior            |   wispcharacter            |         #0410           | 
+| Witchlight        | witchlightproject             | witchlightcharacter     |   witchlightbehavior       |         #0152           | 
+| Chicken           | chickenproject                | chickenbehavior         |   chickencharater          |         #0322           | 
+| Hare              | hareproject                   | harebehavior            |   harecharater             |         #0297           | 
 
