@@ -99,59 +99,61 @@ The unique namecode  of the actual patch. It is recommended to be short and can 
 The name of the main behavior hkx of the project. For humans this is `0_master`. In case of name conflicts between different projects, use the unique identifier as defined on the readme.
 
 ### **state_machine_name** 
-The name of the state machine to inject the graph reference under. In almost all cases, it doesn't matter which state machine it is injected under as long as it exists. Usually, the easiest state machine to find is the root level machine, which is `#0340` for humans.
+The name of the state machine to inject the graph reference under. In almost all cases, it doesn't matter which state machine it is injected under as long as it exists. Usually, the easiest state machine to find is the root behavior machine, which is `#0340` for humans.
 
 ### **character_file** 
-The name of the character hkx, which is where animations are registered. Some projects share the same behavior hkx but have their own character hkx, so there may be more than one character file to inject into (as is the case for `defaultmale` and `defaultfemale`)
+The name of the character hkx, which is where animations are registered. Some projects share the same behavior hkx but have their own character hkx, so there may be more than one character file to inject into (as is the case for `defaultmale` and `defaultfemale`). Alternatively, an indirect identifier can be used.
 
 ### **behavior_xml** 
 The actual behavior hkx files that have been unpacked and are now in readable xml format with the `.xml` extension. There can be multiple xml files under the same folder if they all need to be injected under the same state machine.
 
 ## Cheatsheet
 
-Here are the behavior, character, and root state machine info for all the vanilla Skyrim projects, to save users the trouble of finding it on their own.
+Unfortunately the naming conventions for these files are all over the place and there are typos so it's not possible to guess the names directly.
+
+Here are the behavior, character, and root state machine info for all the vanilla Skyrim projects, to save users the trouble of finding it on their own. 
 
 
-|                   | Project Name                  | Main Behavior Name | Character File    | Root State Machine Name | 
-| --------------    | ------------                  | ------------------ | ----------------- | ----------------------- |
-| Flame Atronach    | atronachflame                 |                    |                   |                         | 
-| Frost Atronach    | atronachfrostproject          |                    |                   |                         | 
-| Storm Atronach    | atronachstormproject          |                    |                   |                         | 
-| Bear              | bearproject                   |                    |                   |                         | 
-| Dog               | dogproject                    |                    |                   |                         | 
-| Wolf              | wolfproject                   |                    |                   |                         |
-| Female Human      | defaultfemale                 |                    |                   |                         | 
-| Male Human        | defaultmale                   |                    |                   |                         | 
-| First Person      | firstperson                   |                    |                   |                         | 
-| Chaurus           | chaurusproject                |                    |                   |                         | 
-| Highland Cow      | highlandcowproject            |                    |                   |                         | 
-| Deer              | deerproject                   |                    |                   |                         | 
-| Dragon            | dragonproject                 |                    |                   |                         | 
-| Dragon Priest     | dragon_priest                 |                    |                   |                         | 
-| Draugr            | draugrproject                 |                    |                   |                         | 
-| Skeleton          | draugrskeletonproject         |                    |                   |                         | 
-| Dwarven Sphere    | spherecenturion               |                    |                   |                         | 
-| Dwarven Spider    | dwarvenspidercenturionproject |                    |                   |                         | 
-| Dwarven Centurion | steamproject                  |                    |                   |                         | 
-| Falmer            | falmerproject                 |                    |                   |                         | 
-| Frostbite Spider  | frostbitespiderproject        |                    |                   |                         | 
-| Giant             | giantproject                  |                    |                   |                         | 
-| Goat              | goatproject                   |                    |                   |                         | 
-| Hagraven          | hagravenproject               |                    |                   |                         | 
-| Horker            | horkerproject                 |                    |                   |                         | 
-| Horse             | horseproject                  |                    |                   |                         | 
-| Ice Wraith        | icewraithproject              |                    |                   |                         | 
-| Mammoth           | mammothproject                |                    |                   |                         | 
-| Mudcrab           | mudcrabproject                |                    |                   |                         | 
-| Sabre Cat         | sabrecatproject               |                    |                   |                         | 
-| Skeever           | skeeverproject                |                    |                   |                         | 
-| Slaughterfish     | slaughterfishproject          |                    |                   |                         | 
-| Spriggan          | spriggan                      |                    |                   |                         | 
-| Troll             | trollproject                  |                    |                   |                         | 
-| Vampire Lord      | vampirelord                   |                    |                   |                         | 
-| Werewolf Beast    | werewolfbeastproject          |                    |                   |                         | 
-| Wisp              | wispproject                   |                    |                   |                         | 
-| Witchlight        | witchlightproject             |                    |                   |                         | 
-| Chicken           | chickenproject                |                    |                   |                         | 
-| Hare              | hareproject                   |                    |                   |                         | 
+|                   | Project Name                  | Main Behavior Name      |     Character File         | Root State Machine Name | 
+| --------------    | ------------                  | ------------------      | -----------------          | ----------------------- |
+| Flame Atronach    | atronachflame                 | atronachflamebehavior   |   atronachflame            |         #0414           | 
+| Frost Atronach    | atronachfrostproject          | atronachfrostbehavior   |   atronachfrostcharacter   |         #0439           | 
+| Storm Atronach    | atronachstormproject          | atronachstormbehavior   |   atronachstormcharacter   |         #0369           | 
+| Bear              | bearproject                   | bearbehavior            |   bearcharacter            |         #0151           | 
+| Dog               | dogproject                    | dogbehavior             |   dog                      |         #0144           | 
+| Wolf              | wolfproject                   | wolfbehavior            |   wolf                     |         #0169           |
+| Female Human      | defaultfemale                 | 0_master                |   defaultfemale            |         #0340           | 
+| Male Human        | defaultmale                   | 0_master                |   defaultmale              |         #0340           | 
+| First Person      | firstperson                   | firstperson             |   firstperson              |         #0167           | 
+| Chaurus           | chaurusproject                | chaurusbehavior         |   chaurus                  |         #0495           | 
+| Cow               | highlandcowproject            | h-cowbehavior           |   h_cowcharater            |         #0152           | 
+| Deer              | deerproject                   | deerbehavior            |   deercharater             |         #0145           | 
+| Dragon            | dragonproject                 | dragonbehavior          |   dragontest               |         #1588           | 
+| Dragon Priest     | dragon_priest                 | dragon_priest           |   dragon_priest            |                         | 
+| Draugr            | draugrproject                 | draugrbehavior          |   draugr                   |         #1998           | 
+| Skeleton          | draugrskeletonproject         | draugrbehavior          |   draugr_skeleton          |         #1998           | 
+| Dwarven Sphere    | spherecenturion               | scbehavior              |   spherecenturion          |                         | 
+| Dwarven Spider    | dwarvenspidercenturionproject | dwarvenspiderbehavior   |   dwarvenspidercenturion   |                         | 
+| Dwarven Centurion | steamproject                  | steambehavior           |   dwarvensteam             |                         | 
+| Falmer            | falmerproject                 | falmerbehavior          |   falmer                   |                         | 
+| Frostbite Spider  | frostbitespiderproject        | frostbitespiderbehavior |   frostbitespidercharacter |                         | 
+| Giant             | giantproject                  | giantbehavior           |   giantcharacter           |                         | 
+| Goat              | goatproject                   | goatbehavior            |   goatcharater             |                         | 
+| Hagraven          | hagravenproject               | hagravenbehavior        |   hagravencharacter        |                         | 
+| Horker            | horkerproject                 | horkerbehavior          |   horker                   |                         | 
+| Horse             | horseproject                  |                         |                            |                         | 
+| Ice Wraith        | icewraithproject              |                         |                            |                         | 
+| Mammoth           | mammothproject                |                         |                            |                         | 
+| Mudcrab           | mudcrabproject                |                         |                            |                         | 
+| Sabre Cat         | sabrecatproject               |                         |                            |                         | 
+| Skeever           | skeeverproject                |                         |                            |                         | 
+| Slaughterfish     | slaughterfishproject          |                         |                            |                         | 
+| Spriggan          | spriggan                      |                         |                            |                         | 
+| Troll             | trollproject                  |                         |                            |                         | 
+| Vampire Lord      | vampirelord                   |                         |                            |                         | 
+| Werewolf Beast    | werewolfbeastproject          |                         |                            |                         | 
+| Wisp              | wispproject                   |                         |                            |                         | 
+| Witchlight        | witchlightproject             |                         |                            |                         | 
+| Chicken           | chickenproject                |                         |                            |                         | 
+| Hare              | hareproject                   |                         |                            |                         | 
 
