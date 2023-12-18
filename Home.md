@@ -23,4 +23,17 @@ A behaviour patcher is a program that reads the edits to the various pack files 
 
 First pioneered by Fore through FNIS for Skyrim, then further developed through Nemesis, Pandora is the latest culmination of the decade of work that has gone into the relatively underrecognized field of behaviour.
 
+### Engine Comparison
 
+# Comparison Table
+
+
+|                         | **Pandora**                             | **Nemesis**                            | **FNIS**                 |
+| -------------           | ------------                            | -------------                          | ------------             |
+| **OS**                  | Windows                                 | Windows/Linux                          | Windows                  |
+| **Game**                | Skyrim SE/AE                            | Skyrim SE/AE                           | Skyrim SE/AE/LE          |
+| **Support**             | Humans & creatures                      | Humans & some creatures                | Humans & creatures       |
+| **Patching**            | Behavior                                | Behavior                               | Limited Behavior         |
+| **Export**              | HKX2                                    | HKXCMD                                 | HKXCMD                   |
+| **Cross-Compatibility** | Supports almost all FNIS & Nemesis Mods | Supports almost all FNIS Mods          | Supports Own Format Only |
+| **Source**              | Open Source (GPL v3)                    | Open Source (GPL v3)                   | Closed Source            |
