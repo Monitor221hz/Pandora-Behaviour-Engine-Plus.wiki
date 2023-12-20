@@ -111,10 +111,10 @@ The actual behavior hkx files that have been unpacked and are now in readable xm
 
 Unfortunately the naming conventions for these files are all over the place and there are typos so it's not possible to guess the names directly.
 
-Here are the behavior, character, and root state machine info for all the vanilla Skyrim projects, to save users the trouble of finding it on their own. 
+Here are the behavior, character, and root state machine info for all the vanilla Skyrim projects, to save users the trouble of finding it on their own. These are exactly as named in the original files, which includes misspellings.
 
 
-|                   | Project Name                  | Main Behavior Name      |     Character File         | Root State Machine Name | 
+| **In-Game Name**      | **Project Name**                  | **Main Behavior Name**      |     **Character File**         | **Root State Machine Name** | 
 | --------------    | ------------                  | ------------------      | -----------------          | ----------------------- |
 | Flame Atronach    | atronachflame                 | atronachflamebehavior   |   atronachflame            |         #0414           | 
 | Frost Atronach    | atronachfrostproject          | atronachfrostbehavior   |   atronachfrostcharacter   |         #0439           | 
@@ -153,7 +153,15 @@ Here are the behavior, character, and root state machine info for all the vanill
 | Vampire Lord      | vampirelord                   | vampirelord             |   vampirelord              |         #1114           | 
 | Werewolf Beast    | werewolfbeastproject          | werewolfbehavior        |   werewolf                 |         #1207           | 
 | Wisp              | wispproject                   | wispbehavior            |   wispcharacter            |         #0410           | 
-| Witchlight        | witchlightproject             | witchlightcharacter     |   witchlightbehavior       |         #0152           | 
+| Witchlight        | witchlightproject             | witchlightbehavior      |   witchlightcharacter      |         #0152           | 
 | Chicken           | chickenproject                | chickenbehavior         |   chickencharater          |         #0322           | 
 | Hare              | hareproject                   | harebehavior            |   harecharater             |         #0297           | 
-
+| Chaurus Flyer     | chaurusflyer                  | chaurusflyerbehavior    |   chaurusflyercharacter    |         #0402           |
+| Vampire Brute     | vampirebruteproject           | vampirebrutebehavior    |   vampirebrutecharacter    |         #0502           |
+| Lurker            | benthiclurkerproject          | benthiclurkerbehavior   |   benthiclurkercharacter   |         #0708           | 
+| Bristleback       | boarriekling                  | boarbehavior            |   boar                     |         #0548           |
+| Dwarven Ballista  | ballistacenturion             | bcbehavior              |   ballistacenturion        |         #0475           |
+| Seeker            | hmdaedra                      | hmdaedra                |   hmdaedracharacter        |         #0490           |
+| Netch             | netchproject                  | netchbehavior           |   netchcharacter           |         #0279           |
+| Riekling          | rieklingproject               | rieklingbehavior        |   rieklingcharacter        |         #0730           |
+| Ash Hopper        | scribproject                  | scribbehavior           |   scrib                    |         #0578           |
