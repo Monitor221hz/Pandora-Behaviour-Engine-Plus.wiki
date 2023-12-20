@@ -113,7 +113,9 @@ Graph injection can be automated with this [python script](https://gist.github.c
 
 Place the script and [hkxcmd.exe](https://www.nexusmods.com/skyrim/mods/1797) into the mod folder, and run it. Hkx files must either be unpacked xml beside the python script or must be in LE format in their respective behavior folder. 
 
-The generated patch is compatible with Pandora Engine for SSE regardless of if the hkx files were in LE or xml.
+FNIS for both LE and SE generate debug xml files for animlists in `..\GenerateFNIS_for_Modders\temporary_logs`. If these are available, place these beside the python script and it won't have to work with unpacking LE files, so the script can be run in the SE mod folder directly.
+
+The generated patch is compatible with Pandora Engine for SSE regardless of if the hkx files were in LE or xml. Hkxconv option is not available because it is inconsistent and sometimes cannot convert SE FNIS files.
 
 ## Cheatsheet
 
