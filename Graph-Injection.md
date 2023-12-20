@@ -107,6 +107,14 @@ The name of the character hkx, which is where animations are registered. Some pr
 ### **behavior_xml** 
 The actual behavior hkx files that have been unpacked and are now in readable xml format with the `.xml` extension. There can be multiple xml files under the same folder if they all need to be injected under the same state machine.
 
+## Automation
+
+Graph injection can be automated with this [python script](https://gist.github.com/Monitor144hz/d8bf1efa1781bf157794ee7d8858aed3). Note however, that it requires some setup to work.
+
+Place the script and [hkxcmd.exe](https://www.nexusmods.com/skyrim/mods/1797) into the mod folder, and run it. Hkx files must either be unpacked xml beside the python script or must be in LE format in their respective behavior folder. 
+
+The generated patch is compatible with Pandora Engine for SSE regardless of if the hkx files were in LE or xml.
+
 ## Cheatsheet
 
 Unfortunately the naming conventions for these files are all over the place and there are typos so it's not possible to guess the names directly.
