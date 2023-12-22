@@ -138,7 +138,7 @@ Here are the behavior, character, and root state machine info for all the vanill
 | Chaurus           | chaurusproject                | chaurusbehavior         |   chaurus                  |         #0495           | 
 | Cow               | highlandcowproject            | h-cowbehavior           |   h_cowcharater            |         #0152           | 
 | Deer              | deerproject                   | deerbehavior            |   deercharater             |         #0145           | 
-| Dragon            | dragonproject                 | dragonbehavior          |   dragontest               |         #1588           | 
+| Dragon            | dragonproject                 | dragonbehavior          |   dragontest               |         #1610           | 
 | Dragon Priest     | dragon_priest                 | dragon_priest           |   dragon_priest            |         #0758           | 
 | Draugr            | draugrproject                 | draugrbehavior          |   draugr                   |         #1998           | 
 | Skeleton          | draugrskeletonproject         | draugrbehavior          |   draugr_skeleton          |         #1998           | 
