@@ -1,4 +1,4 @@
-# Overview
+# Overview (DEPRECATED)
 One of Pandora's flagship features is graph injection, which refers to injecting a graph reference into a specific location in the vanilla graphs, merging any animation events, variables, and optionally animations. 
 
 Not only does this system trump animlists in terms of efficiency and performance, but it also provides a way to port FNIS mods using just the generated hkx file from GenerateFNISForModders.exe
