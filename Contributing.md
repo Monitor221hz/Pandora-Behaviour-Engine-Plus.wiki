@@ -29,5 +29,10 @@ Keep in mind that users are not in a position to decide which files will contrib
 
 Provide an image or video of the issue if possible.
 
+<br/>
 
+**Reports that follow very little or none of these guidelines will be ignored, and likely closed.**
+
+
+**Please take some extra time to create a good report, so that developers can fix the issue quicker and easier.**
 
