@@ -1,4 +1,4 @@
-## What is Pandora?
+## Overview
 
 Pandora Behavior Engine is a specialized software program designed to patch the behavior files in Skyrim Special Edition, specifically those in the Havok 2010 .hkx format. 
 
