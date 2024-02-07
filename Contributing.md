@@ -8,6 +8,7 @@ Whether you're a user, a mod author, or a programmer, there are many ways to con
 Users of the program can help development by submitting good bug reports through Github's issue tracking system. 
 
 <br/>
+
 #### Provide Instructions on Reproducing the Problem
 
 When submitting a bug report, please provide the steps that another user should take to reproduce the same issue. Always write your report under the assumption that the developers have no information about the bug, as is the case most of the time. 
