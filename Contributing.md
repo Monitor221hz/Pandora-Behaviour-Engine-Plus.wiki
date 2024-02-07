@@ -3,7 +3,7 @@ Whether you're a user, a mod author, or a programmer, there are many ways to con
 
 ## Users
 
-### Submitting A Good Bug Report
+### Bug Reports
 
 Users of the program can help development by submitting good bug reports through Github's issue tracking system. 
 
