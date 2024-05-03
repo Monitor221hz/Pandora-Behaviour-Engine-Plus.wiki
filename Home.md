@@ -33,6 +33,6 @@ First pioneered by Fore through FNIS for Skyrim, then further developed through 
 | **Support**             | Humans & creatures                      | Humans & some creatures                | Humans & creatures       |
 | **Patching**            | Behavior                                | Behavior                               | Limited Behavior         |
 | **Export**              | HKX2                                    | HKXCMD                                 | HKXCMD                   |
-| **Cross-Compatibility** | Supports almost all FNIS & Nemesis Mods | Supports almost all FNIS Mods          | Supports Own Format Only |
+| **Cross-Compatibility** | Supports most FNIS & all Nemesis Mods   | Supports almost all FNIS Mods          | Supports Own Format Only |
 | **Source**              | Open Source (GPL v3)                    | Open Source (GPL v3)                   | Closed Source            |
 | **Animations**          | Add via behavior or graph injection     | Add via behavior or animlist           | Add via animlist         |
