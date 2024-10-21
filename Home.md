@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 Pandora Behavior Engine is a specialized software program designed to patch the behavior files in Skyrim Special Edition, specifically those in the Havok 2010 .hkx format. 
 
@@ -8,7 +8,7 @@ The name "Pandora" in Pandora Behavior Engine alludes to the idea of unlocking a
 
 <br/>
 
-### What is Havok Behavior™?
+## What is Havok Behavior™?
 
 Havok Behavior is a proprietary middleware software for controlling animation logic in video games through non-deterministic finite state automata. These automata are serialized in pack files with the `hkx` extension using a custom binary format, which hkxcmd and hkx2 can unpack.
 
@@ -17,13 +17,13 @@ Thanks to the work of modders, these pack files can be edited using various tool
 
 <br/>
 
-### What is a Behaviour Patcher? 
+## What is a Behaviour Patcher? 
 
 A behaviour patcher is a program that reads the edits to the various pack files and merges the edits into a final output. This is necessary to have multiple mods making edits to the same files without conflicts. 
 
 First pioneered by Fore through FNIS for Skyrim, then further developed through Nemesis, Pandora is the latest culmination of the decade of work that has gone into the relatively underrecognized field of behaviour.
 
-### Engine Comparison
+## Engine Comparison
 
 
 |                         | **Pandora**                             | **Nemesis**                            | **FNIS**                 |
