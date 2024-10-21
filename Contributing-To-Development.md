@@ -36,3 +36,19 @@ Provide an image or video of the issue if possible.
 
 **Please take some extra time to create a good report, so that developers can fix the issue quicker and easier.**
 
+# Developers
+
+## Learning
+
+### Havok
+Please take the time to read legally acquired Havok™ SDK manuals dated as close to 2010 as possible (Havok™ Anarchy 2011 is a good reference). This page will not provide links to this documentation. 
+
+Contributors are not expected to have practical experience with using the Havok SDK but knowing the different layouts for skeletons, characters, behavior, etc. is extremely helpful for understanding the engine.
+
+In addition, reading the raw xml of unpacked `.hkx` files will help with understanding the output, and getting accustomed to the extremely verbose flavour of Havok™ XML. This is needed for debugging Pandora's output files. There are applications available for unpacking `.hkx` files from binary to XML, namely [hkxconv](https://github.com/ret2end/hkxconv) (64 bit), and [hkxcmd](https://github.com/figment/hkxcmd) (32 bit)
+
+### C#
+If you're new to C#, please don't contribute until you feel like you know enough to understand the code and its purpose. This is not a beginner project and contributors need to understand intermediate to advanced concepts such as parallelization/concurrency, MVVM, Linq, and Reflection.
+
+### GUI
+If you are new to Avalonia, please read the [documentation.](https://docs.avaloniaui.net/)
