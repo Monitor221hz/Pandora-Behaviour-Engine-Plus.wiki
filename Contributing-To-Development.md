@@ -47,8 +47,21 @@ Contributors are not expected to have practical experience with using the Havok 
 
 In addition, reading the raw xml of unpacked `.hkx` files will help with understanding the output, and getting accustomed to the extremely verbose flavour of Havok™ XML. This is needed for debugging Pandora's output files. There are applications available for unpacking `.hkx` files from binary to XML, namely [hkxconv](https://github.com/ret2end/hkxconv) (64 bit), and [hkxcmd](https://github.com/figment/hkxcmd) (32 bit)
 
+In case you want to jump into editing behavior files, use either [Haviour](https://github.com/Pentalimbed/Haviour) or [Skyrim Behavior Editor.](https://github.com/BrannigansLaw/Skyrim-Behavior-Editor-).
+
 ### C#
 If you're new to C#, please don't contribute until you feel like you know enough to understand the code and its purpose. This is not a beginner project and contributors need to understand intermediate to advanced concepts such as parallelization/concurrency, MVVM, Linq, and Reflection.
 
 ### GUI
 If you are new to Avalonia, please read the [documentation.](https://docs.avaloniaui.net/)
+
+## Pull Requests
+Before you start any pull request, please make sure you understand the part of the engine you're changing. 
+
+Pull requests should be styled in this format:
+```[Commit Type]: [Short Explanation] [User Implications]```
+
+## Code Style
+There are no strict guidelines for code style, just be sure to follow a naming convention consistent with the rest of the code. 
+
+Try to avoid name abbreviations where possible, the extra second spent typing the full name is well worth the clarity and decrease on cognitive load it provides the developers.
