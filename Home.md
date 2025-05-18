@@ -29,8 +29,9 @@ First pioneered by Fore through FNIS for Skyrim, then further developed through 
 | **OS**                  | Windows/Linux/MacOS                     | Windows/Linux                          | Windows                  |
 | **Game**                | Skyrim SE/AE                            | Skyrim SE/AE                           | Skyrim SE/AE/LE          |
 | **Support**             | Humans & creatures                      | Humans & some creatures                | Humans & creatures       |
-| **Patching**            | Behavior                                | Behavior                               | Limited Behavior         |
+| **Patching**            | Behavior, Imperative                    | Behavior, Imperative                   | Behavior, Declarative    |
 | **Export**              | HKX2E                                   | HKXCMD                                 | HKXCMD                   |
-| **Cross-Compatibility** | Most FNIS mods & all Nemesis mods       | Almost all FNIS Mods                   | Own Format Only          |
+| **Cross-Compatibility** | Most FNIS mods & all Nemesis mods*      | Almost all FNIS Mods                   | Own Format Only          |
 | **Source**              | Open Source (GPL v3)                    | Open Source (GPL v3)                   | Closed Source            |
 | **Animations**          | Add via behavior or animlist            | Add via behavior or animlist           | Add via animlist         |
+*Pandora does not support FNIS/Nemesis features for which a modern alternative exists, e.g Sexy Move, PCEA replaced by OAR and baked motion data obsolete by AMR
