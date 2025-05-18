@@ -34,4 +34,6 @@ First pioneered by Fore through FNIS for Skyrim, then further developed through 
 | **Cross-Compatibility** | Most FNIS mods & all Nemesis mods*      | Almost all FNIS Mods                   | Own Format Only          |
 | **Source**              | Open Source (GPL v3)                    | Open Source (GPL v3)                   | Closed Source            |
 | **Animations**          | Add via behavior or animlist            | Add via behavior or animlist           | Add via animlist         |
-*Pandora does not support FNIS/Nemesis features for which a modern alternative exists, e.g Sexy Move, PCEA replaced by OAR and baked motion data obsolete by AMR
+
+
+\*Pandora does not support FNIS/Nemesis features for which a modern alternative exists, e.g Sexy Move, PCEA replaced by OAR and baked motion data obsolete by AMR
